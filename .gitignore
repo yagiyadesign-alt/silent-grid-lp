@@ -1,0 +1,22 @@
+# 環境変数・認証情報（誤って公開リポジトリにコミットしないこと）
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 一時ファイル・ログ
+*.log
+*.tmp
+
+# 実企業の商標ロゴ元画像（12_ムードボード作成/sozai/の作業用素材。
+# docs/では架空ロゴに差し替え済みのため、公開リポジトリには含めない）
+12_ムードボード作成/sozai/
+
+# 個人のローカル環境用Claude Code設定（.claude/settings.jsonのみ共有対象）
+.claude/settings.local.json

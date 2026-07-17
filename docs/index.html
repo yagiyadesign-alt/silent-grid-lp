@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SILENT GRID | 映画公式サイト</title>
+<meta name="description" content="2026年2月15日公開。GRID（格子）の隙間からしか覗けない、ひとつの喪失を体験する映画『SILENT GRID』公式サイト。">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:title" content="SILENT GRID | 映画公式サイト">
+<meta property="og:description" content="GRID（格子）の隙間からしか覗けない、ひとつの喪失を体験する映画『SILENT GRID』公式サイト。2026年2月15日公開。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0B0D'/%3E%3Cg stroke='%2338C6E0' stroke-width='2' fill='none'%3E%3Cline x1='11' y1='4' x2='11' y2='28'/%3E%3Cline x1='21' y1='4' x2='21' y2='28'/%3E%3Cline x1='4' y1='11' x2='28' y2='11'/%3E%3Cline x1='4' y1='21' x2='28' y2='21'/%3E%3C/g%3E%3Crect x='13' y='13' width='6' height='6' fill='%2338C6E0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">本文へスキップ</a>
+
+<!-- ===================== 1. header ===================== -->
+<header class="section-01_header" id="header">
+  <div class="header-inner">
+    <a href="#hero" class="section-01_logo" aria-label="SILENT GRID トップへ">
+      <span class="logo-white">SILENT</span> <span class="logo-primary">GRID</span>
+    </a>
+
+    <nav class="header-nav" aria-label="サイト内ナビゲーション">
+      <ul>
+        <li><a href="#story">STORY</a></li>
+        <li><a href="#characters">CHARACTERS</a></li>
+        <li><a href="#staff">CAST &amp; STAFF</a></li>
+        <li><a href="#screening">上映情報</a></li>
+        <li><a href="#streaming">配信情報</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-cta">
+      <a href="#screening" class="btn btn-primary">チケット情報</a>
+      <a href="#streaming" class="btn btn-outline">配信情報</a>
+    </div>
+
+    <div class="header-mobile-actions">
+      <a href="#screening" class="pill pill-primary">チケット</a>
+      <a href="#streaming" class="pill pill-outline">配信</a>
+      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="メニューを開く">
+        <span class="section-01_menu-icon-bar-01"></span>
+        <span class="section-01_menu-icon-bar-02"></span>
+        <span class="section-01_menu-icon-bar-03"></span>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="モバイルナビゲーション" hidden>
+    <ul>
+      <li><a href="#story">STORY</a></li>
+      <li><a href="#characters">CHARACTERS</a></li>
+      <li><a href="#staff">CAST &amp; STAFF</a></li>
+      <li><a href="#screening">上映情報</a></li>
+      <li><a href="#streaming">配信情報</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ===================== 2. ファーストビュー ===================== -->
+  <section class="section-02_hero" id="hero" aria-label="ファーストビュー">
+    <div class="hero-bg-texture" aria-hidden="true"></div>
+
+    <div class="hero-inner">
+      <p class="hero-genre">SF SUSPENSE FILM</p>
+
+      <div class="section-02_hero-title">
+        <h1 class="section-02_hero-title_text"><span class="logo-white">SILENT</span> <span class="logo-primary">GRID</span></h1>
+        <span class="section-02_hero-title_rule" aria-hidden="true"></span>
+      </div>
+
+      <div class="hero-hud hero-hud-tl" aria-hidden="true">
+        <span class="hud-line" data-typewriter="MEMORY_SCAN_01"></span>
+        <span class="hud-line" data-typewriter="STATUS: MONITORING"></span>
+        <span class="hud-line" data-typewriter="SIGNAL: 97%"></span>
+      </div>
+      <div class="hero-hud hero-hud-tr" aria-hidden="true">
+        <span class="hud-line" data-typewriter="GRID_REF: 7A-3C"></span>
+        <span class="hud-line" data-typewriter="SUBJECT: UNKNOWN"></span>
+        <span class="hud-line" data-typewriter="MODE: SCAN"></span>
+      </div>
+
+      <div class="hero-visual">
+        <span class="section-02_hero-light-beam" aria-hidden="true"></span>
+
+        <span class="section-02_hero-bracket-corner-tl" aria-hidden="true"></span>
+        <span class="section-02_hero-bracket-corner-tr" aria-hidden="true"></span>
+        <span class="section-02_hero-bracket-corner-bl" aria-hidden="true"></span>
+        <span class="section-02_hero-bracket-corner-br" aria-hidden="true"></span>
+
+        <div class="hero-grid hero-grid-pc" aria-hidden="true">
+          <!-- 5x3 = 15 cells / open cell index 7 (center) -->
+          <span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span>
+          <span class="hero-cell"></span><span class="hero-cell"></span>
+          <span class="hero-cell hero-cell-open"><img src="assets/images/hero-eye.webp" alt="" loading="eager"></span>
+          <span class="hero-cell"></span><span class="hero-cell"></span>
+          <span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span>
+        </div>
+
+        <div class="hero-grid hero-grid-mobile" aria-hidden="true">
+          <!-- 3x3 = 9 cells / open cell index 4 (center) -->
+          <span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span>
+          <span class="hero-cell"></span>
+          <span class="hero-cell hero-cell-open"><img src="assets/images/hero-eye.webp" alt="" loading="eager"></span>
+          <span class="hero-cell"></span>
+          <span class="hero-cell"></span><span class="hero-cell"></span><span class="hero-cell"></span>
+        </div>
+      </div>
+
+      <div class="hero-scrim">
+        <p class="hero-copy-heading">その記憶は、<br class="br-mobile">格子の向こうにある。</p>
+        <p class="hero-copy-body">見えているのは、ほんの一マスだけ。<br>すべてを見せない世界で、あなたは何に気づくだろうか。</p>
+        <p class="hero-date"><span class="hero-date-y">2026.</span><span class="hero-date-md">02.15</span> <span class="hero-date-label">IN THEATERS</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 3. 予告動画 ===================== -->
+  <section class="section-03_trailer" id="trailer" aria-label="予告動画">
+    <div class="container">
+      <button type="button" class="trailer-frame" id="trailerButton" aria-label="予告編を再生">
+        <img src="assets/images/trailer-thumb.webp" alt="予告編サムネイル：格子状の構造物越しに見える近未来都市の夜景" loading="lazy">
+        <span class="trailer-play" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="31" fill="#fff"/><path d="M26 20 L46 32 L26 44 Z" fill="#0A0B0D"/></svg>
+        </span>
+        <span class="trailer-status" id="trailerStatus" hidden>COMING SOON</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== 4. 世界観・ストーリー概要 ===================== -->
+  <section class="section-04_story" id="story" aria-label="世界観・ストーリー概要">
+    <img class="story-bg" src="assets/images/story.webp" alt="霧に沈む近未来都市メトロポリス・トーキョーの夜景" loading="lazy">
+    <div class="story-text">
+      <h2>消えてしまっても<br>追いかけたい記憶がある。</h2>
+      <p>20XX年、東京。都市圏「メトロポリス・トーキョー」——すべての市民の記憶がクラウドに管理される時代。記憶データ解析官ハルト・アイカワは、自分のログにある3日間の空白に気づく。消えていたのは、恋人ミサキ・サトウとの最後の記憶。彼女は事故で亡くなったと告げられていたが、調べるほどに、その死には不自然な点が浮かび上がる。その先にあったのは、この都市を監視する、巨大な網の存在だった。記憶を取り戻すことは、自分の存在を消されることを意味する。それでもハルトは、失った愛と真実のために、闇の奥へと進み続ける。</p>
+    </div>
+  </section>
+
+  <!-- ===================== 5. 設定資料・GRID解説 ===================== -->
+  <section class="section-05_grid-log" id="setting" aria-label="設定資料・GRID解説">
+    <div class="hero-bg-texture" aria-hidden="true"></div>
+    <div class="container grid-log-inner">
+      <h2>格子は、隠すためにある。</h2>
+      <p class="grid-log-subcopy">語らないことも、ひとつの証言だ。</p>
+      <p class="grid-log-intro">「グリッドシステム」——全市民の記憶を監視し、危険因子を消し去るという、政府の巨大ネットワーク。その存在に触れた者から、記憶は消えていく。</p>
+
+      <div class="grid-log-list">
+
+        <button type="button" class="grid-log-block section-05_grid-log-01" data-log="01" aria-expanded="false">
+          <span class="grid-log-closed">
+            <span class="grid-log-lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v3H9V7a3 3 0 0 1 3-3z"/></svg>
+            </span>
+            <span class="grid-log-hud-label">ENCRYPTED_LOG</span>
+            <span class="grid-log-hint"><span class="hint-pc">クリックして解除</span><span class="hint-mobile">タップして解除</span></span>
+          </span>
+          <span class="grid-log-open">
+            <img src="assets/images/grid-log-01.webp" alt="都市構造の3Dワイヤーフレーム断片" loading="lazy">
+            <span class="grid-log-caption">20XX 記憶クラウド管理制度 施行</span>
+          </span>
+        </button>
+
+        <button type="button" class="grid-log-block section-05_grid-log-02" data-log="02" aria-expanded="false">
+          <span class="grid-log-closed">
+            <span class="grid-log-lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v3H9V7a3 3 0 0 1 3-3z"/></svg>
+            </span>
+            <span class="grid-log-hud-label">ENCRYPTED_LOG</span>
+            <span class="grid-log-hint"><span class="hint-pc">クリックして解除</span><span class="hint-mobile">タップして解除</span></span>
+          </span>
+          <span class="grid-log-open">
+            <img src="assets/images/grid-log-02.webp" alt="監視カメラ視点で捉えた夜の交差点" loading="lazy">
+            <span class="grid-log-caption">グリッドシステム</span>
+          </span>
+        </button>
+
+        <button type="button" class="grid-log-block section-05_grid-log-03" data-log="03" aria-expanded="false">
+          <span class="grid-log-closed">
+            <span class="grid-log-lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v3H9V7a3 3 0 0 1 3-3z"/></svg>
+            </span>
+            <span class="grid-log-hud-label">ENCRYPTED_LOG</span>
+            <span class="grid-log-hint"><span class="hint-pc">クリックして解除</span><span class="hint-mobile">タップして解除</span></span>
+          </span>
+          <span class="grid-log-open">
+            <img src="assets/images/grid-log-03.webp" alt="記憶波形を解析するHUD画面" loading="lazy">
+            <span class="grid-log-caption">記憶ログに3日間の空白を検出</span>
+          </span>
+        </button>
+
+        <button type="button" class="grid-log-block section-05_grid-log-04" data-log="04" aria-expanded="false">
+          <span class="grid-log-closed">
+            <span class="grid-log-lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28"><path fill="currentColor" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm0 2a3 3 0 0 1 3 3v3H9V7a3 3 0 0 1 3-3z"/></svg>
+            </span>
+            <span class="grid-log-hud-label">ENCRYPTED_LOG</span>
+            <span class="grid-log-hint"><span class="hint-pc">クリックして解除</span><span class="hint-mobile">タップして解除</span></span>
+          </span>
+          <span class="grid-log-open">
+            <img src="assets/images/grid-log-04.webp" alt="座標データが点滅する監視グリッドマップ" loading="lazy">
+            <span class="grid-log-caption">消された恋人の記憶</span>
+          </span>
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 6. キャラクター紹介 ===================== -->
+  <section class="section-06_characters" id="characters" aria-label="キャラクター紹介">
+    <div class="container">
+      <div class="section-heading-group">
+        <h2>七つの格子に、七つの喪失。</h2>
+        <p class="section-subcopy-en">CAST</p>
+      </div>
+
+      <div class="character-grid">
+
+        <button type="button" class="char-cell char-cell-lg section-06_character-01" data-char="01">
+          <img class="char-photo" src="assets/images/cast-01.webp" alt="ハルト・アイカワ（ZACK CRUZ）のポートレート" loading="lazy">
+          <span class="char-gradient" aria-hidden="true"></span>
+          <span class="char-line">彼は、愛した記憶を、失いかけている。</span>
+          <span class="char-caption"><span class="char-name">ハルト・アイカワ</span>／<span class="char-actor">ZACK CRUZ</span></span>
+        </button>
+
+        <button type="button" class="char-cell char-cell-lg section-06_character-02" data-char="02">
+          <img class="char-photo" src="assets/images/cast-02.webp" alt="ミサキ・サトウ（ALICE KIM）のポートレート" loading="lazy">
+          <span class="char-gradient" aria-hidden="true"></span>
+          <span class="char-line">彼女は、名前ごと<br>消されかけている。</span>
+          <span class="char-caption"><span class="char-name">ミサキ・サトウ</span>／<span class="char-actor">ALICE KIM</span></span>
+        </button>
+
+        <button type="button" class="char-cell char-cell-lg section-06_character-03" data-char="03">
+          <img class="char-photo" src="assets/images/cast-03.webp" alt="レン・クロキ（KEVIN LEE）のポートレート" loading="lazy">
+          <span class="char-gradient" aria-hidden="true"></span>
+          <span class="char-line">彼は、誰の記録にも残らない<br>存在になっていく。</span>
+          <span class="char-caption"><span class="char-name">レン・クロキ</span>／<span class="char-actor">KEVIN LEE</span></span>
+        </button>
+
+        <div class="char-grid-sm">
+          <button type="button" class="char-cell char-cell-sm section-06_character-04" data-char="04">
+            <img class="char-photo" src="assets/images/cast-04.webp" alt="ルナ・シノミヤ（LILY WOOD）のポートレート" loading="lazy">
+            <span class="char-gradient" aria-hidden="true"></span>
+            <span class="char-line">彼女は、味方の顔を<br>演じ続けている。</span>
+            <span class="char-caption"><span class="char-name">ルナ・シノミヤ</span><span class="char-actor-line"><span class="char-sep">／</span><span class="char-actor">LILY WOOD</span></span></span>
+          </button>
+
+          <button type="button" class="char-cell char-cell-sm section-06_character-05" data-char="05">
+            <img class="char-photo" src="assets/images/cast-05.webp" alt="セイジ・キリュウ（MAX LEE）のポートレート" loading="lazy">
+            <span class="char-gradient" aria-hidden="true"></span>
+            <span class="char-line">彼は、追う理由を<br>見失いかけている。</span>
+            <span class="char-caption"><span class="char-name">セイジ・キリュウ</span><span class="char-actor-line"><span class="char-sep">／</span><span class="char-actor">MAX LEE</span></span></span>
+          </button>
+
+          <button type="button" class="char-cell char-cell-sm section-06_character-06" data-char="06">
+            <img class="char-photo" src="assets/images/cast-06.webp" alt="リナ・ナナセ（ANNA GARCIA）のポートレート" loading="lazy">
+            <span class="char-gradient" aria-hidden="true"></span>
+            <span class="char-line">彼女は、誰にも渡せない真実を抱えている。</span>
+            <span class="char-caption"><span class="char-name">リナ・ナナセ</span><span class="char-actor-line"><span class="char-sep">／</span><span class="char-actor">ANNA GARCIA</span></span></span>
+          </button>
+
+          <button type="button" class="char-cell char-cell-sm section-06_character-07" data-char="07">
+            <img class="char-photo" src="assets/images/cast-07.webp" alt="タクミ・カミヤ（DANIEL BROOKS）のポートレート" loading="lazy">
+            <span class="char-gradient" aria-hidden="true"></span>
+            <span class="char-line">彼は、消された記憶に<br>まだ気づいていない。</span>
+            <span class="char-caption"><span class="char-name">タクミ・カミヤ</span><span class="char-actor-line"><span class="char-sep">／</span><span class="char-actor">DANIEL BROOKS</span></span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 7. スタッフ・制作情報 ===================== -->
+  <section class="section-07_staff" id="staff" aria-label="スタッフ・制作情報">
+    <div class="staff-group">
+      <div class="staff-portrait">
+        <img src="assets/images/director.webp" alt="監督 黒瀬直人のポートレート" loading="lazy">
+      </div>
+      <div class="staff-text">
+        <p class="section-subcopy-en">COMMENTS</p>
+        <div class="staff-text-col">
+          <h2>削ぎ落としたのは、情報ではない。</h2>
+          <p class="staff-quote">「説明すればするほど、この世界の恐怖は薄れていく。<br>だから、私たちは語らないことを選んだ。」<br>監督：黒瀬 直人</p>
+          <p class="staff-credits">脚本：早川 涼 / 美術：芦田 美咲 / 音楽：小林 玲（クレジット・簡潔表記）</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 8. メイキング映像 ===================== -->
+  <section class="section-08_making" id="making" aria-label="メイキング映像">
+    <div class="container">
+      <button type="button" class="making-frame" id="makingButton" aria-label="メイキング映像を再生">
+        <img src="assets/images/making.webp" alt="メイキング映像サムネイル：都市セットのCGワイヤーフレーム" loading="lazy">
+        <span class="trailer-play" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="100%" height="100%"><circle cx="32" cy="32" r="31" fill="#fff"/><path d="M26 20 L46 32 L26 44 Z" fill="#0A0B0D"/></svg>
+        </span>
+        <span class="trailer-status" id="makingStatus" hidden>COMING SOON</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== 9. コンテンツ ===================== -->
+  <section class="section-09_contents" id="contents" aria-label="コンテンツ">
+    <img class="contents-bg" src="assets/images/contents-music.webp" alt="主題歌イメージビジュアル" loading="lazy">
+    <div class="contents-text">
+      <p class="content-card-label">THEME SONG</p>
+      <p class="content-card-jp">主題歌</p>
+    </div>
+  </section>
+
+  <!-- ===================== 10. 上映スケジュール・劇場情報 ===================== -->
+  <section class="section-10_screening" id="screening" aria-label="上映スケジュール・劇場情報">
+    <div class="container schedule-inner">
+      <h2>あとは、劇場の暗闇で。</h2>
+      <p class="schedule-body">公開日、上映劇場はこちらから。格子の続きは、スクリーンの中にある。</p>
+      <p class="schedule-date"><span class="hero-date-y">2026.</span><span class="hero-date-md">02.15</span> <span class="hero-date-label">IN THEATERS</span></p>
+
+      <p class="logo-caption">上映フォーマット・劇場検索はこちらから</p>
+      <ul class="logo-row" aria-label="上映フォーマット・劇場情報">
+        <li class="logo-imax"><img src="assets/images/logo-imax.webp" alt="ULTRA SCREEN" loading="lazy"></li>
+        <li class="logo-star"><img src="assets/images/logo-star-theaters.png" alt="NOVA THEATERS" loading="lazy"></li>
+        <li class="logo-movieticket"><img src="assets/images/logo-movieticket.png" alt="シネチケ" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 11. 配信情報 ===================== -->
+  <section class="section-11_streaming" id="streaming" aria-label="配信情報">
+    <div class="container schedule-inner">
+      <h2>静寂は、どこででも訪れる。</h2>
+      <p class="schedule-body">配信での視聴も、同じ静けさを保ったまま。あなたの部屋で、格子を開いてほしい。</p>
+      <p class="schedule-date"><span class="hero-date-y">2026.</span><span class="hero-date-md">10.15</span> <span class="hero-date-label">DELIVERY</span></p>
+
+      <p class="logo-caption">配信プラットフォームはこちらから</p>
+      <ul class="logo-row streaming-logo-row" aria-label="配信プラットフォーム">
+        <li class="logo-netflix"><img src="assets/images/logo-netflix.webp" alt="STREAMIX" loading="lazy"></li>
+        <li class="logo-primevideo"><img src="assets/images/logo-primevideo.webp" alt="ORBIT VIDEO" loading="lazy"></li>
+        <li class="logo-hulu"><img src="assets/images/logo-hulu.webp" alt="PULSE" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== 12. SNSシェア・考察コンテンツ ===================== -->
+  <section class="section-12_sns" id="sns" aria-label="SNSシェア・考察コンテンツ">
+    <div class="container">
+      <h2>気づいた人だけが、語り始める。</h2>
+      <p class="schedule-body">観たあとの言葉は、あなたのものにしてほしい。気づいたことを、静かに語ってもいい。</p>
+
+      <div class="comment-grid">
+        <figure class="comment-card">
+          <h3>「静けさそのものが、恐怖として機能する稀有な作品」</h3>
+          <blockquote>
+            <p>多くを語らない演出が、かえって観客の想像力を掻き立てる。声高な演出に頼らない胆力に、久々に唸らされた。<br>―映画評論家A</p>
+          </blockquote>
+        </figure>
+        <figure class="comment-card">
+          <h3>「監視社会ものの新しい文法」</h3>
+          <blockquote>
+            <p>断片的に明かされる設定が、考察の余地を大きく広げている。GRIDというモチーフの使い方に、既視感のない緊張感があった。<br>―SF考察コミュニティB</p>
+          </blockquote>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== 13. footer ===================== -->
+<footer class="section-13_footer" id="footer">
+  <div class="container">
+    <p class="footer-heading">静寂の中でだけ、伝えたことがある。</p>
+
+    <nav class="footer-links" aria-label="フッターナビゲーション">
+      <a href="#screening">チケット情報</a>
+      <a href="#streaming">配信情報</a>
+      <span>公式SNS</span>
+      <a href="#story">STORY</a>
+      <a href="#characters">CHARACTERS</a>
+      <a href="#staff">CAST &amp; STAFF</a>
+    </nav>
+
+    <p class="footer-credit">© SILENT GRID PROJECT — クレジット情報(控えめ表記)</p>
+    <p class="footer-disclaimer">本サイトはWebサイト企画学習のために制作した架空の映画のプロモーションサイトです。実在の作品・人物・サービスとは関係ありません。</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

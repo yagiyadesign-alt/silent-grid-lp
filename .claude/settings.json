@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(mkdir -p \"/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/01_デスクリサーチ/output\")",
+      "WebFetch(domain:psycho-pass.com)",
+      "WebFetch(domain:wwws.warnerbros.co.jp)",
+      "WebFetch(domain:web.archive.org)",
+      "WebFetch(domain:ai-saiban.jp)",
+      "WebFetch(domain:the-runningman-movie.jp)",
+      "WebFetch(domain:www.the-runningman-movie.jp)",
+      "WebFetch(domain:www.theghostintheshell-anime.jp)",
+      "Bash(mkdir -p \"/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/02_クライアントヒアリング/output\")",
+      "Bash(python3 -c ' *)",
+      "Bash(pip list *)",
+      "Bash(pip install *)",
+      "Bash(pip3 install *)",
+      "Edit(/.claude/skills/11_wireframe/**)",
+      "Edit(/.claude/skills/13_material-image/**)",
+      "Bash(mkdir -p \"/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/12_ムードボード作成/output\" && mkdir -p \"/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/.claude/skills/12_moodboard\")",
+      "Edit(/.claude/skills/12_moodboard/**)",
+      "Edit(/.claude/skills/14_design-comp/**)",
+      "Edit(/.claude/skills/15_coding/**)",
+      "Edit(/.claude/skills/16_publish/**)",
+      "Bash(echo \"exit:$?\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/pc_world2.png \"https://www.figma.com/api/mcp/asset/5e873f93-cafc-41c3-bcd7-ab9abea61528\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/pc_setting2.png \"https://www.figma.com/api/mcp/asset/11864dbb-ad8c-41da-b290-b6c1ae0a8cca\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/mobile_full2.png \"https://www.figma.com/api/mcp/asset/bdcc8019-70bf-4869-be45-c0d0e273fd31\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/m_setting.png \"https://www.figma.com/api/mcp/asset/07e8e555-cb62-486c-8dc1-bfbb71404280\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/m_chars2.png \"https://www.figma.com/api/mcp/asset/ab481bf7-961f-4260-bafc-b46f7aae4f51\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/m_header3.png \"https://www.figma.com/api/mcp/asset/9535c1cb-0e4a-4f40-b755-e1d2abf35172\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/m_fv2.png \"https://www.figma.com/api/mcp/asset/72301347-e715-427a-aee8-7f4e364b82a3\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/pc_world5.png \"https://www.figma.com/api/mcp/asset/ed438bf4-1c0a-4d92-b8ce-383fce3f9947\")",
+      "Bash(curl -sL -o /private/tmp/claude-501/-Users-yagi-Claude-Code-VS-Code-Web----------------LP/62d553cb-f1ef-45ad-b09e-bbb7bafd838d/scratchpad/pc_setting3.png \"https://www.figma.com/api/mcp/asset/5a2f0134-5315-483f-a9c5-f002f60221f5\")"
+    ],
+    "additionalDirectories": [
+      "/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/01_デスクリサーチ/output",
+      "/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/02_クライアントヒアリング/output",
+      "/Users/yagi/Claude Code/VS Code/Webサイト企画 _最終課題_映画宣伝LP/.claude/skills"
+    ]
+  }
+}
